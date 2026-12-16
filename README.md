@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 dry-monads = { git = "https://github.com/Bindles/dry-monads" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
